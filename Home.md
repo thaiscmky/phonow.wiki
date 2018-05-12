@@ -4,7 +4,7 @@ Welcome to the _PhoNow_ wiki!
 * **Frontend**: The, Thais
 * **Backend**:  Vinanti, Yewbdar, Carlos
 * **Scrum Master**: Thais
-* **Server Administrator**: Carlos
+* **Server Administrator**: Thais
 
 ## Meetings and Getting Help
 Please refer to [Methods of Communication](https://github.com/thaiscmky/phonow/wiki/01.-Methods-of-Communication) page
