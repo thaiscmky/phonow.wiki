@@ -1,5 +1,4 @@
 Generic Helpful Resources
-* [ProgrammableWeb API directory](https://www.programmableweb.com/)
 * [About Automation on Github Projects](https://help.github.com/articles/about-automation-for-project-boards/)
 * [A place for testing HTML5 patterns](http://html5pattern.com/Names)
 * [A place for testing regex in general](https://regex101.com/)
