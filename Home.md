@@ -1,8 +1,8 @@
 Welcome to the _PhoNow_ wiki!
 
 ## Team Members
-* **Frontend**: The, Carlos
-* **Backend**:  Vinanti, Yewbdar, Thais
+* **Frontend**: The, Thais
+* **Backend**:  Vinanti, Yewbdar, Carlos
 * **Scrum Master**: Thais
 * **Server Administrator**: Carlos
 
