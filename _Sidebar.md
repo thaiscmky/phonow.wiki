@@ -1,4 +1,5 @@
 Generic Helpful Resources
+* [Git Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet)
 * [Unit test your JavaScript using Mocha and Chai](https://www.sitepoint.com/unit-test-javascript-mocha-chai/)
 * [About Automation on Github Projects](https://help.github.com/articles/about-automation-for-project-boards/)
 * [A place for testing HTML5 patterns](http://html5pattern.com/Names)
